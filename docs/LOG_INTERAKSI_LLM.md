@@ -7,7 +7,7 @@
 
 > **Tanggal Sesi:** 28/11/2026  
 > **Topik Proyek:** Neural Style Transfer (NST) Berbasis VGG-19 & Gram Matrix From Scratch  
-> **Tautan Sesi Chat:** `[Tempel tautan share link / ekspor chat LLM kelompok di sini]`
+
 
 ---
 
